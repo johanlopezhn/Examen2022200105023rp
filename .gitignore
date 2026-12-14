@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+# Secretos: NO subir
+app/google-services.json
+*.jks
+*.keystore
+*service-account*.json

@@ -1,0 +1,12 @@
+Capturas de evidencia del proyecto (app en emulador con Google Play).
+
+  1_inicio_sesion.jpg      -> pantalla de inicio de sesion
+  2_acceso_fallido.jpg     -> mensaje de acceso fallido con credenciales incorrectas
+  3_listado.jpg            -> listado de empleados (CRUD)
+  4_selector_ubicacion.jpg -> seleccion de ubicacion en el mapa
+  5_formulario_empleado.jpg-> formulario con latitud/longitud autocompletadas
+  6_listado_nuevo.jpg      -> listado luego de crear un empleado
+  7_mapa.jpg               -> mapa con los marcadores de los empleados
+
+Datos y cuentas de prueba usados: Ana Perez, Carlos Mejia, Lucia Flores y Johan Lopez.
+La cuenta de prueba se crea desde el boton "Crear cuenta de prueba" con un correo ficticio.
